@@ -24,6 +24,8 @@ a:hover{color:#F4EDE2}
 .fa-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:center}
 @media (max-width:900px){.fa-grid{grid-template-columns:minmax(0,1fr)}}
 .tl li:last-child{padding-bottom:0}
+.sr-sticky{position:sticky;top:110px}
+@media (max-width:900px){.sr-sticky{position:static}}
 </style>
 </helmet>
 
@@ -208,7 +210,7 @@ a:hover{color:#F4EDE2}
 
   <section id="surecler" data-screen-label="Süreçler" style="background:#1C1311;scroll-margin-top:70px">
     <div style="max-width:1360px;margin:0 auto;padding:clamp(96px,12vw,160px) clamp(20px,4vw,48px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:56px clamp(32px,6vw,96px);align-items:start">
-      <div style="display:grid;gap:36px;align-content:start;position:sticky;top:110px">
+      <div class="sr-sticky" style="display:grid;gap:36px;align-content:start">
         <div style="display:grid;gap:20px">
           <div style="font-size:12px;letter-spacing:0.28em;text-transform:uppercase;color:#EACDA2">Şeffaf süreç</div>
           <h2 style="margin:0;font-weight:300;font-size:clamp(40px,4.6vw,64px);line-height:1.02;letter-spacing:-0.03em;text-wrap:balance">Her adım görünür, her kalem onaylı.</h2>
