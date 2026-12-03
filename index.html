@@ -34,6 +34,14 @@ a:hover{color:#F4EDE2}
 .nl:hover::after,.nl:focus-visible::after{transform:scaleX(1)}
 .nc{color:#0E0B0A;background:#EACDA2;border:1px solid #EACDA2;padding:12px 22px;border-radius:2px;white-space:nowrap;transition:background .25s,color .25s,transform .25s,box-shadow .25s}
 .nc:hover,.nc:focus-visible{background:transparent;color:#EACDA2;transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,0.25)}
+.mm{display:grid;padding:4px clamp(20px,4vw,48px) 22px;background:#F4EDE2;border-top:1px solid #E3D8C8;box-shadow:0 24px 40px rgba(28,19,17,0.28);max-height:calc(100vh - 72px);overflow-y:auto;animation:mmIn .28s ease both}
+@keyframes mmIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.ml{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font-size:14px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:#1C1311;border-bottom:1px solid #DDCFBB;transition:color .2s,padding .2s}
+.ml::after{content:'→';font-size:16px;letter-spacing:0;color:#800000;opacity:0.65;transition:opacity .2s}
+.ml:hover,.ml:focus-visible,.ml:active{color:#800000;padding-left:10px}
+.ml:hover::after,.ml:focus-visible::after,.ml:active::after{opacity:1}
+.mc{display:block;margin-top:18px;padding:15px;border-radius:4px;background:#800000;color:#F4EDE2;text-align:center;font-size:13px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase}
+.mc:hover,.mc:focus-visible,.mc:active{background:#5C0000;color:#F4EDE2}
 .sr-sticky{position:sticky;top:110px}
 @media (max-width:900px){.sr-sticky{position:static}}
 .tm{grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #0E0B0A}
@@ -63,12 +71,12 @@ a:hover{color:#F4EDE2}
     </sc-if>
   </div>
   <sc-if value="{{ menuVisible }}" hint-placeholder-val="{{ false }}">
-    <nav onClick="{{ closeMenu }}" style="display:grid;padding:8px clamp(20px,4vw,48px) 28px;font-size:28px;font-weight:300;background:#800000">
-      <a href="#hizmetler" style="color:#F4EDE2;padding:14px 0;border-bottom:1px solid #9A2A22">Hizmetler</a>
-      <a href="#fark" style="color:#F4EDE2;padding:14px 0;border-bottom:1px solid #9A2A22">Fark</a>
-      <a href="#hakkimizda" style="color:#F4EDE2;padding:14px 0;border-bottom:1px solid #9A2A22">Hakkımızda</a>
-      <a href="#is-ortakligi" style="color:#F4EDE2;padding:14px 0;border-bottom:1px solid #9A2A22">İş ortaklığı</a>
-      <a href="#iletisim" style="color:#EACDA2;padding:14px 0">İletişim</a>
+    <nav class="mm" onClick="{{ closeMenu }}">
+      <a class="ml" href="#hizmetler">Hizmetler</a>
+      <a class="ml" href="#fark">Fark</a>
+      <a class="ml" href="#hakkimizda">Hakkımızda</a>
+      <a class="ml" href="#is-ortakligi">İş ortaklığı</a>
+      <a class="mc" href="#iletisim">İletişim</a>
     </nav>
   </sc-if>
 </header>
