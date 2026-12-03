@@ -26,6 +26,10 @@ a:hover{color:#F4EDE2}
 .tl li:last-child{padding-bottom:0}
 .sr-sticky{position:sticky;top:110px}
 @media (max-width:900px){.sr-sticky{position:static}}
+.tm{grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #0E0B0A}
+.tm>div{padding:44px 32px 0 0}
+.tm .dot{left:0;top:-7px}
+@media (max-width:900px){.tm{grid-template-columns:minmax(0,1fr);border-top:0;border-left:1px solid #0E0B0A;margin-left:7px}.tm>div{padding:0 0 48px 32px}.tm>div:last-child{padding-bottom:0}.tm .dot{left:-7px;top:18px}}
 </style>
 </helmet>
 
@@ -66,10 +70,18 @@ a:hover{color:#F4EDE2}
     <div style="position:relative;max-width:1360px;width:100%;margin:0 auto;padding:clamp(110px,11vw,150px) clamp(20px,4vw,48px) clamp(56px,6vw,88px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:40px clamp(24px,4vw,64px);align-items:center">
       <div style="display:grid;gap:32px">
         <h1 style="margin:0;font-weight:300;font-size:clamp(56px,8vw,128px);line-height:0.92;letter-spacing:-0.035em">Araç için<br><span style="font-family:'Poppins',sans-serif;font-weight:500;letter-spacing:-0.02em;color:#EACDA2">her şey.</span></h1>
-        <p style="margin:0;max-width:500px;font-size:clamp(18px,1.6vw,21px);line-height:1.6;font-weight:300;color:#F1DCC0;text-wrap:pretty">Aracın yolda kaldığı andan yeniden yola çıktığı ana kadar — çekici, servis, ikame araç, otopark ve hukuk. Tek uygulama, tek ödeme.</p>
+        <p style="margin:0;max-width:500px;font-size:clamp(18px,1.6vw,21px);line-height:1.6;font-weight:300;color:#F1DCC0;text-wrap:pretty">Aracın yolda kaldığı andan yeniden yola çıktığı ana kadar; çekici, servis, ikame araç, otopark ve hukuk. Tek uygulama, tek ödeme.</p>
         <div style="display:flex;flex-wrap:wrap;gap:14px">
           <a href="#hizmetler" style="background:#EACDA2;color:#0E0B0A;padding:18px 30px;border-radius:2px;font-size:13px;letter-spacing:0.18em;text-transform:uppercase;font-weight:500;white-space:nowrap" style-hover="background:#F4EDE2;color:#0E0B0A">Hizmetleri keşfedin</a>
           <a href="#is-ortakligi" style="border:1px solid #EACDA2;color:#F4EDE2;padding:17px 30px;border-radius:2px;font-size:13px;letter-spacing:0.18em;text-transform:uppercase;white-space:nowrap" style-hover="border-color:#EACDA2;color:#EACDA2">İş ortağı olun</a>
+        </div>
+        <div style="display:grid;gap:14px;padding-top:28px;border-top:1px solid rgba(234,205,162,0.25);max-width:500px">
+          <span style="font-size:12px;letter-spacing:0.22em;text-transform:uppercase;color:#EACDA2">Mobil uygulamamız yakında</span>
+          <div style="display:flex;flex-wrap:wrap;gap:12px">
+          <!-- Mağaza linkleri hazır olunca ilgili <a> etiketine href="..." ekleyin -->
+          <a data-store="ios" aria-label="App Store (yakında)" style="display:block;line-height:0"><img src="assets/badges/app-store.svg" alt="App Store'da yakında" style="height:52px;width:auto;display:block"></a>
+          <a data-store="android" aria-label="Google Play (yakında)" style="display:block;line-height:0"><img src="assets/badges/google-play.svg" alt="Google Play'de yakında" style="height:52px;width:auto;display:block"></a>
+          </div>
         </div>
       </div>
       <div style="display:grid;justify-items:center">
@@ -100,45 +112,45 @@ a:hover{color:#F4EDE2}
     </div>
   </section>
 
-  <section id="hizmetler" data-screen-label="Hizmetler" style="scroll-margin-top:70px">
+  <section id="hizmetler" data-screen-label="Hizmetler" style="background:#E6D8C3;color:#0E0B0A;scroll-margin-top:70px">
     <div style="max-width:1360px;margin:0 auto;padding:clamp(96px,12vw,160px) clamp(20px,4vw,48px)">
       <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin-bottom:64px">
         <div style="display:grid;gap:20px">
-          <div style="font-size:12px;letter-spacing:0.28em;text-transform:uppercase;color:#EACDA2">Birinci vagon</div>
+          <div style="font-size:12px;letter-spacing:0.28em;text-transform:uppercase;color:#800000">Birinci vagon</div>
           <h2 style="margin:0;font-weight:300;font-size:clamp(40px,5vw,72px);line-height:1;letter-spacing:-0.03em">Altı hizmet.<br>Tek yolculuk.</h2>
         </div>
-        <p style="margin:0;max-width:380px;font-size:17px;line-height:1.6;color:#E0C3A6;font-weight:300">Çekiciden hukuka; her adım aynı uygulamada, aynı ödemede ve kayıt altında.</p>
+        <p style="margin:0;max-width:380px;font-size:17px;line-height:1.6;color:#3A302B;font-weight:300">Çekiciden hukuka; her adım aynı uygulamada, aynı ödemede ve kayıt altında.</p>
       </div>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1px;background:#9E2B22;border:1px solid #9E2B22">
-        <div style="background:#800000;padding:clamp(28px,3vw,44px);display:grid;gap:28px;align-content:start;min-height:300px;transition:background .3s" style-hover="background:#5C0000">
-          <div style="display:flex;justify-content:space-between;align-items:start"><span style="font-weight:500;font-size:13px;color:#EACDA2">01</span><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#EACDA2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 34h28M4 34v-6h18l4-8h8l6 8v6h-4"/><circle cx="12" cy="36" r="3"/><circle cx="38" cy="36" r="3"/><path d="M6 28l6-8h8"/></svg></div>
-          <h3 style="margin:0;font-weight:300;font-size:clamp(24px,2.3vw,32px);line-height:1.15;letter-spacing:-0.01em;color:#F4EDE2">Yol yardım ve çekici</h3>
-          <p style="margin:0;font-size:16px;line-height:1.65;font-weight:300;color:#F1DCC0;text-wrap:pretty">Kaza ya da arızada en yakın çekici. 10.000+ partnerle şehir içi ve şehirler arası; canlı takip, fotoğraflı teslim.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:10px">
+        <div style="background:#FFFDF9;border-radius:8px;padding:clamp(26px,2.6vw,38px);display:grid;gap:24px;align-content:start;min-height:300px;box-shadow:0 10px 30px rgba(58,48,43,0.08);transition:transform .3s,box-shadow .3s" style-hover="transform:translateY(-6px);box-shadow:0 24px 48px rgba(58,48,43,0.16)">
+          <div style="display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:start"><span style="font-weight:500;font-size:13px;color:#8A6A45;border:1px solid #E0D1BA;border-radius:999px;padding:5px 12px">01</span><svg viewBox="0 0 48 48" width="68" height="68" style="background:#800000;border-radius:6px;padding:13px" fill="none" stroke="#EACDA2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 34h28M4 34v-6h18l4-8h8l6 8v6h-4"/><circle cx="12" cy="36" r="3"/><circle cx="38" cy="36" r="3"/><path d="M6 28l6-8h8"/></svg></div>
+          <h3 style="margin:0;font-weight:600;font-size:clamp(24px,2.3vw,32px);line-height:1.15;letter-spacing:-0.01em;color:#0E0B0A">Yol yardım ve çekici</h3>
+          <p style="margin:0;font-size:16px;line-height:1.65;font-weight:300;color:#4A3F38;text-wrap:pretty">Kaza ya da arızada en yakın çekici. 10.000+ partnerle şehir içi ve şehirler arası; canlı takip, fotoğraflı teslim.</p>
         </div>
-        <div style="background:#800000;padding:clamp(28px,3vw,44px);display:grid;gap:28px;align-content:start;min-height:300px;transition:background .3s" style-hover="background:#5C0000">
-          <div style="display:flex;justify-content:space-between;align-items:start"><span style="font-weight:500;font-size:13px;color:#EACDA2">02</span><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#EACDA2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 38h40M4 26h36M4 26v12"/><path d="M8 26v-6l3-1 2-4h6l2 4 3 1v6M26 26v-6l3-1 2-4h6l2 4 3 1v6"/></svg></div>
-          <h3 style="margin:0;font-weight:300;font-size:clamp(24px,2.3vw,32px);line-height:1.15;letter-spacing:-0.01em;color:#F4EDE2">Planlı ve çoklu taşıma</h3>
-          <p style="margin:0;font-size:16px;line-height:1.65;font-weight:300;color:#F1DCC0;text-wrap:pretty">Filolar, galeriler ve kurumsal müşteriler için güzergâh bazlı, uçtan uca izlenebilir toplu taşıma.</p>
+        <div style="background:#FFFDF9;border-radius:8px;padding:clamp(26px,2.6vw,38px);display:grid;gap:24px;align-content:start;min-height:300px;box-shadow:0 10px 30px rgba(58,48,43,0.08);transition:transform .3s,box-shadow .3s" style-hover="transform:translateY(-6px);box-shadow:0 24px 48px rgba(58,48,43,0.16)">
+          <div style="display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:start"><span style="font-weight:500;font-size:13px;color:#8A6A45;border:1px solid #E0D1BA;border-radius:999px;padding:5px 12px">02</span><svg viewBox="0 0 48 48" width="68" height="68" style="background:#800000;border-radius:6px;padding:13px" fill="none" stroke="#EACDA2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 38h40M4 26h36M4 26v12"/><path d="M8 26v-6l3-1 2-4h6l2 4 3 1v6M26 26v-6l3-1 2-4h6l2 4 3 1v6"/></svg></div>
+          <h3 style="margin:0;font-weight:600;font-size:clamp(24px,2.3vw,32px);line-height:1.15;letter-spacing:-0.01em;color:#0E0B0A">Planlı ve çoklu taşıma</h3>
+          <p style="margin:0;font-size:16px;line-height:1.65;font-weight:300;color:#4A3F38;text-wrap:pretty">Filolar, galeriler ve kurumsal müşteriler için güzergâh bazlı, uçtan uca izlenebilir toplu taşıma.</p>
         </div>
-        <div style="background:#800000;padding:clamp(28px,3vw,44px);display:grid;gap:28px;align-content:start;min-height:300px;transition:background .3s" style-hover="background:#5C0000">
-          <div style="display:flex;justify-content:space-between;align-items:start"><span style="font-weight:500;font-size:13px;color:#EACDA2">03</span><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#EACDA2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M30 8a9 9 0 0 0-8 12L8 34a4 4 0 0 0 6 6l14-14a9 9 0 0 0 12-8l-6 4-4-4z"/></svg></div>
-          <h3 style="margin:0;font-weight:300;font-size:clamp(24px,2.3vw,32px);line-height:1.15;letter-spacing:-0.01em;color:#F4EDE2">Servis ve onarım</h3>
-          <p style="margin:0;font-size:16px;line-height:1.65;font-weight:300;color:#F1DCC0;text-wrap:pretty">3.000+ anlaşmalı servis; her kalemi uzmanımızın piyasa fiyatıyla kontrol ettiği onaylı teklif.</p>
+        <div style="background:#FFFDF9;border-radius:8px;padding:clamp(26px,2.6vw,38px);display:grid;gap:24px;align-content:start;min-height:300px;box-shadow:0 10px 30px rgba(58,48,43,0.08);transition:transform .3s,box-shadow .3s" style-hover="transform:translateY(-6px);box-shadow:0 24px 48px rgba(58,48,43,0.16)">
+          <div style="display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:start"><span style="font-weight:500;font-size:13px;color:#8A6A45;border:1px solid #E0D1BA;border-radius:999px;padding:5px 12px">03</span><svg viewBox="0 0 48 48" width="68" height="68" style="background:#800000;border-radius:6px;padding:13px" fill="none" stroke="#EACDA2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M30 8a9 9 0 0 0-8 12L8 34a4 4 0 0 0 6 6l14-14a9 9 0 0 0 12-8l-6 4-4-4z"/></svg></div>
+          <h3 style="margin:0;font-weight:600;font-size:clamp(24px,2.3vw,32px);line-height:1.15;letter-spacing:-0.01em;color:#0E0B0A">Servis ve onarım</h3>
+          <p style="margin:0;font-size:16px;line-height:1.65;font-weight:300;color:#4A3F38;text-wrap:pretty">3.000+ anlaşmalı servis; her kalemi uzmanımızın piyasa fiyatıyla kontrol ettiği onaylı teklif.</p>
         </div>
-        <div style="background:#800000;padding:clamp(28px,3vw,44px);display:grid;gap:28px;align-content:start;min-height:300px;transition:background .3s" style-hover="background:#5C0000">
-          <div style="display:flex;justify-content:space-between;align-items:start"><span style="font-weight:500;font-size:13px;color:#EACDA2">04</span><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#EACDA2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 30v-5l4-1 3-6a3 3 0 0 1 3-2h12a3 3 0 0 1 3 2l3 6 4 1v5"/><path d="M8 30h32"/><circle cx="15" cy="32" r="3"/><circle cx="33" cy="32" r="3"/><circle cx="14" cy="12" r="4"/><path d="M18 12h14m-4 0v4m-5-4v3"/></svg></div>
-          <h3 style="margin:0;font-weight:300;font-size:clamp(24px,2.3vw,32px);line-height:1.15;letter-spacing:-0.01em;color:#F4EDE2">İkame araç</h3>
-          <p style="margin:0;font-size:16px;line-height:1.65;font-weight:300;color:#F1DCC0;text-wrap:pretty">İkame aracınız aynı çekiciyle kapınıza gelir; hayatınıza kaldığınız yerden devam edersiniz.</p>
+        <div style="background:#FFFDF9;border-radius:8px;padding:clamp(26px,2.6vw,38px);display:grid;gap:24px;align-content:start;min-height:300px;box-shadow:0 10px 30px rgba(58,48,43,0.08);transition:transform .3s,box-shadow .3s" style-hover="transform:translateY(-6px);box-shadow:0 24px 48px rgba(58,48,43,0.16)">
+          <div style="display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:start"><span style="font-weight:500;font-size:13px;color:#8A6A45;border:1px solid #E0D1BA;border-radius:999px;padding:5px 12px">04</span><svg viewBox="0 0 48 48" width="68" height="68" style="background:#800000;border-radius:6px;padding:13px" fill="none" stroke="#EACDA2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 30v-5l4-1 3-6a3 3 0 0 1 3-2h12a3 3 0 0 1 3 2l3 6 4 1v5"/><path d="M8 30h32"/><circle cx="15" cy="32" r="3"/><circle cx="33" cy="32" r="3"/><circle cx="14" cy="12" r="4"/><path d="M18 12h14m-4 0v4m-5-4v3"/></svg></div>
+          <h3 style="margin:0;font-weight:600;font-size:clamp(24px,2.3vw,32px);line-height:1.15;letter-spacing:-0.01em;color:#0E0B0A">İkame araç</h3>
+          <p style="margin:0;font-size:16px;line-height:1.65;font-weight:300;color:#4A3F38;text-wrap:pretty">İkame aracınız aynı çekiciyle kapınıza gelir; hayatınıza kaldığınız yerden devam edersiniz.</p>
         </div>
-        <div style="background:#800000;padding:clamp(28px,3vw,44px);display:grid;gap:28px;align-content:start;min-height:300px;transition:background .3s" style-hover="background:#5C0000">
-          <div style="display:flex;justify-content:space-between;align-items:start"><span style="font-weight:500;font-size:13px;color:#EACDA2">05</span><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#EACDA2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="32" height="32" rx="6"/><path d="M19 33V15h7a5 5 0 0 1 0 10h-7"/></svg></div>
-          <h3 style="margin:0;font-weight:300;font-size:clamp(24px,2.3vw,32px);line-height:1.15;letter-spacing:-0.01em;color:#F4EDE2">Otopark</h3>
-          <p style="margin:0;font-size:16px;line-height:1.65;font-weight:300;color:#F1DCC0;text-wrap:pretty">Onarım bütçesi hazır olana kadar güvenli otopark; fotoğraflı giriş kaydı, baştan belli günlük ücret.</p>
+        <div style="background:#FFFDF9;border-radius:8px;padding:clamp(26px,2.6vw,38px);display:grid;gap:24px;align-content:start;min-height:300px;box-shadow:0 10px 30px rgba(58,48,43,0.08);transition:transform .3s,box-shadow .3s" style-hover="transform:translateY(-6px);box-shadow:0 24px 48px rgba(58,48,43,0.16)">
+          <div style="display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:start"><span style="font-weight:500;font-size:13px;color:#8A6A45;border:1px solid #E0D1BA;border-radius:999px;padding:5px 12px">05</span><svg viewBox="0 0 48 48" width="68" height="68" style="background:#800000;border-radius:6px;padding:13px" fill="none" stroke="#EACDA2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="32" height="32" rx="6"/><path d="M19 33V15h7a5 5 0 0 1 0 10h-7"/></svg></div>
+          <h3 style="margin:0;font-weight:600;font-size:clamp(24px,2.3vw,32px);line-height:1.15;letter-spacing:-0.01em;color:#0E0B0A">Otopark</h3>
+          <p style="margin:0;font-size:16px;line-height:1.65;font-weight:300;color:#4A3F38;text-wrap:pretty">Onarım bütçesi hazır olana kadar güvenli otopark; fotoğraflı giriş kaydı, baştan belli günlük ücret.</p>
         </div>
-        <div style="background:#800000;padding:clamp(28px,3vw,44px);display:grid;gap:28px;align-content:start;min-height:300px;transition:background .3s" style-hover="background:#5C0000">
-          <div style="display:flex;justify-content:space-between;align-items:start"><span style="font-weight:500;font-size:13px;color:#EACDA2">06</span><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#EACDA2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 8v30M14 40h20M10 14h28"/><path d="M10 14l-6 12h12zM38 14l-6 12h12z"/></svg></div>
-          <h3 style="margin:0;font-weight:300;font-size:clamp(24px,2.3vw,32px);line-height:1.15;letter-spacing:-0.01em;color:#F4EDE2">Hukuk</h3>
-          <p style="margin:0;font-size:16px;line-height:1.65;font-weight:300;color:#F1DCC0;text-wrap:pretty">Haklı olduğunuz kazada hasar bedeli karşı tarafın sigortasından tahsil edilir; dosyayı biz yürütürüz.</p>
+        <div style="background:#FFFDF9;border-radius:8px;padding:clamp(26px,2.6vw,38px);display:grid;gap:24px;align-content:start;min-height:300px;box-shadow:0 10px 30px rgba(58,48,43,0.08);transition:transform .3s,box-shadow .3s" style-hover="transform:translateY(-6px);box-shadow:0 24px 48px rgba(58,48,43,0.16)">
+          <div style="display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:start"><span style="font-weight:500;font-size:13px;color:#8A6A45;border:1px solid #E0D1BA;border-radius:999px;padding:5px 12px">06</span><svg viewBox="0 0 48 48" width="68" height="68" style="background:#800000;border-radius:6px;padding:13px" fill="none" stroke="#EACDA2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 8v30M14 40h20M10 14h28"/><path d="M10 14l-6 12h12zM38 14l-6 12h12z"/></svg></div>
+          <h3 style="margin:0;font-weight:600;font-size:clamp(24px,2.3vw,32px);line-height:1.15;letter-spacing:-0.01em;color:#0E0B0A">Hukuk</h3>
+          <p style="margin:0;font-size:16px;line-height:1.65;font-weight:300;color:#4A3F38;text-wrap:pretty">Haklı olduğunuz kazada hasar bedeli karşı tarafın sigortasından tahsil edilir; dosyayı biz yürütürüz.</p>
         </div>
       </div>
     </div>
@@ -263,21 +275,21 @@ a:hover{color:#F4EDE2}
           <img src="assets/img/eski-otomobil.jpg" alt="1895 dönemine ait eski bir otomobil" loading="lazy" style="position:relative;display:block;width:100%;aspect-ratio:4/3;object-fit:cover;filter:sepia(0.25) contrast(1.02)">
         </figure>
       </div>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));border-top:1px solid #0E0B0A;margin-bottom:clamp(72px,9vw,128px)">
-        <div style="position:relative;padding:44px 32px 0 0;display:grid;gap:12px;align-content:start;opacity:1">
-          <span style="position:absolute;left:0;top:-7px;width:13px;height:13px;border-radius:50%;background:#0E0B0A"></span>
+      <div class="tm" style="display:grid;margin-bottom:clamp(72px,9vw,128px)">
+        <div style="position:relative;display:grid;gap:12px;align-content:start">
+          <span class="dot" style="position:absolute;width:13px;height:13px;border-radius:50%;background:#0E0B0A"></span>
           <span style="font-family:'Poppins',sans-serif;font-weight:500;font-size:clamp(48px,5.6vw,84px);line-height:1;letter-spacing:-0.03em;color:#0E0B0A">1895</span>
           <span style="font-size:13px;letter-spacing:0.2em;text-transform:uppercase;color:#800000">İlk otomobil</span>
           <span style="font-size:16px;line-height:1.6;font-weight:300;color:#3A302B;max-width:320px">Züheyrzade Ahmet Paşa’nın getirdiği ilk benzinli otomobil İstanbul’da Fenerbahçe’de görücüye çıktı.</span>
         </div>
-        <div style="position:relative;padding:44px 32px 0 0;display:grid;gap:12px;align-content:start;opacity:1">
-          <span style="position:absolute;left:0;top:-7px;width:13px;height:13px;border-radius:50%;background:#800000"></span>
+        <div style="position:relative;display:grid;gap:12px;align-content:start">
+          <span class="dot" style="position:absolute;width:13px;height:13px;border-radius:50%;background:#800000"></span>
           <span style="font-family:'Poppins',sans-serif;font-weight:500;font-size:clamp(48px,5.6vw,84px);line-height:1;letter-spacing:-0.03em;color:#800000">Bugün</span>
           <span style="font-size:13px;letter-spacing:0.2em;text-transform:uppercase;color:#800000">Oto Lokomotif kuruldu</span>
           <span style="font-size:16px;line-height:1.6;font-weight:300;color:#3A302B;max-width:320px">İstanbul Şişli, Tekfen Towers. 10.000+ çekici partneri, 3.000+ servis noktası.</span>
         </div>
-        <div style="position:relative;padding:44px 32px 0 0;display:grid;gap:12px;align-content:start;opacity:1">
-          <span style="position:absolute;left:0;top:-7px;width:13px;height:13px;border-radius:50%;background:#F4EDE2;border:2px solid #B9AA98"></span>
+        <div style="position:relative;display:grid;gap:12px;align-content:start">
+          <span class="dot" style="position:absolute;width:13px;height:13px;border-radius:50%;background:#F4EDE2;border:2px solid #B9AA98"></span>
           <span style="font-family:'Poppins',sans-serif;font-weight:500;font-size:clamp(48px,5.6vw,84px);line-height:1;letter-spacing:-0.03em;color:#B9AA98">Yarın</span>
           <span style="font-size:13px;letter-spacing:0.2em;text-transform:uppercase;color:#800000">Yeni vagonlar</span>
           <span style="font-size:16px;line-height:1.6;font-weight:300;color:#3A302B;max-width:320px">Her yeni durakta, araç dünyasının farklı bir ihtiyacını karşılayan yeni bir vagon.</span>
@@ -375,7 +387,7 @@ a:hover{color:#F4EDE2}
       <div style="display:grid;gap:28px;align-content:start">
         <div style="font-size:12px;letter-spacing:0.28em;text-transform:uppercase;color:#EACDA2">İş ortaklığı</div>
         <h2 style="margin:0;font-weight:300;font-size:clamp(40px,5vw,72px);line-height:1;letter-spacing:-0.03em;text-wrap:balance">Her işten pay. Her Salı hakediş.</h2>
-        <p style="margin:0;font-size:18px;line-height:1.7;font-weight:300;color:#F1DCC0;max-width:520px;text-wrap:pretty">Çekici, servis, otopark ve kiralama firmaları için boş kapasite yerine düzenli iş. Pazarlık yok, tahsilat derdi yok — müşteri uygulamada öder, her kalem kendi alıcısına gider. Kurumsal filolar haftalık toplu fatura ile çalışır.</p>
+        <p style="margin:0;font-size:18px;line-height:1.7;font-weight:300;color:#F1DCC0;max-width:520px;text-wrap:pretty">Çekici, servis, otopark ve kiralama firmaları için boş kapasite yerine düzenli iş. Pazarlık yok, tahsilat derdi yok, müşteri uygulamada öder, her kalem kendi alıcısına gider. Kurumsal filolar haftalık toplu fatura ile çalışır.</p>
         <a href="#iletisim" style="justify-self:start;margin-top:8px;border:1px solid #EACDA2;color:#EACDA2;padding:17px 30px;border-radius:2px;font-size:13px;letter-spacing:0.18em;text-transform:uppercase;white-space:nowrap" style-hover="background:#EACDA2;color:#0E0B0A">Başvuru yapın</a>
       </div>
       <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#9E2B22;border:1px solid #9E2B22;align-self:start">
@@ -434,6 +446,14 @@ a:hover{color:#F4EDE2}
 
 <footer lang="tr" style="background:#160F0D;border-top:1px solid #2E201C">
   <div style="max-width:1360px;margin:0 auto;padding:0 clamp(20px,4vw,48px) 36px;display:grid;gap:0">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;padding:32px 0">
+      <span style="font-size:16px;font-weight:300;color:#F1DCC0">Uygulamamız yakında App Store ve Google Play'de.</span>
+      <div style="display:flex;flex-wrap:wrap;gap:12px">
+          <!-- Mağaza linkleri hazır olunca ilgili <a> etiketine href="..." ekleyin -->
+          <a data-store="ios" aria-label="App Store (yakında)" style="display:block;line-height:0"><img src="assets/badges/app-store.svg" alt="App Store'da yakında" style="height:46px;width:auto;display:block"></a>
+          <a data-store="android" aria-label="Google Play (yakında)" style="display:block;line-height:0"><img src="assets/badges/google-play.svg" alt="Google Play'de yakında" style="height:46px;width:auto;display:block"></a>
+      </div>
+    </div>
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;padding-top:28px;border-top:1px solid #3A2722;font-size:14px;letter-spacing:0.03em;text-transform:capitalize;color:#D9B89A">
       <span>© 2026 Oto Lokomotif · Merkez: Tekfen Towers, Şişli / İstanbul</span>
       <nav style="display:flex;flex-wrap:wrap;gap:28px">
