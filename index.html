@@ -28,6 +28,12 @@ a:hover{color:#F4EDE2}
 .fa-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:center}
 @media (max-width:900px){.fa-grid{grid-template-columns:minmax(0,1fr)}}
 .tl li:last-child{padding-bottom:0}
+.nl{position:relative;color:#F4EDE2;padding:10px 0;transition:color .25s}
+.nl::after{content:'';position:absolute;left:0;right:0;bottom:2px;height:2px;border-radius:2px;background:#EACDA2;transform:scaleX(0);transition:transform .3s ease}
+.nl:hover,.nl:focus-visible{color:#EACDA2}
+.nl:hover::after,.nl:focus-visible::after{transform:scaleX(1)}
+.nc{color:#0E0B0A;background:#EACDA2;border:1px solid #EACDA2;padding:12px 22px;border-radius:2px;white-space:nowrap;transition:background .25s,color .25s,transform .25s,box-shadow .25s}
+.nc:hover,.nc:focus-visible{background:transparent;color:#EACDA2;transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,0.25)}
 .sr-sticky{position:sticky;top:110px}
 @media (max-width:900px){.sr-sticky{position:static}}
 .tm{grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #0E0B0A}
@@ -45,11 +51,11 @@ a:hover{color:#F4EDE2}
     </a>
     <sc-if value="{{ wide }}" hint-placeholder-val="{{ true }}">
       <nav style="display:flex;align-items:center;gap:36px;font-size:13px;letter-spacing:0.16em;text-transform:uppercase">
-        <a href="#hizmetler" style="color:#F4EDE2">Hizmetler</a>
-        <a href="#fark" style="color:#F4EDE2">Fark</a>
-        <a href="#hakkimizda" style="color:#F4EDE2">Hakkımızda</a>
-        <a href="#is-ortakligi" style="color:#F4EDE2">İş ortaklığı</a>
-        <a href="#iletisim" style="color:#0E0B0A;background:#EACDA2;padding:12px 22px;border-radius:2px;white-space:nowrap" style-hover="background:#F4EDE2">İletişim</a>
+        <a class="nl" href="#hizmetler">Hizmetler</a>
+        <a class="nl" href="#fark">Fark</a>
+        <a class="nl" href="#hakkimizda">Hakkımızda</a>
+        <a class="nl" href="#is-ortakligi">İş ortaklığı</a>
+        <a class="nc" href="#iletisim">İletişim</a>
       </nav>
     </sc-if>
     <sc-if value="{{ narrow }}" hint-placeholder-val="{{ false }}">
